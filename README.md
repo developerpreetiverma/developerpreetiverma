@@ -1,3 +1,7 @@
+# Hi there, I'm Preeti Verma! 👋
+
+### Software Engineer | Java & Spring Boot | Backend Engineering | Generative AI | RAG | Agentic AI
+
 I'm a **Software Engineer at JPMorgan Chase** with around **5 years of experience** in software development, previously working at **Capgemini**.
 
 I specialize in **Java, Spring Boot, Microservices, and Backend Engineering**, with a growing focus on **Generative AI, RAG, and Agentic AI**. I enjoy building scalable backend systems, exploring new technologies, and turning ideas into practical products.
@@ -6,11 +10,20 @@ I'm also the creator of **[GenQuest](https://genquest.in)**, an AI-powered caree
 
 Always curious, always learning, and always building something new!
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/developerpreety) 
+---
 
+## 🌐 Connect With Me
 
-### Languages
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/developerpreety/)
+
+[![GenQuest](https://img.shields.io/badge/GenQuest-Visit%20Website-6C63FF?style=for-the-badge)](https://genquest.in)
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white)
@@ -18,7 +31,8 @@ Always curious, always learning, and always building something new!
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
-### Backend & Frameworks
+### ⚙️ Backend & Frameworks
+
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
@@ -27,7 +41,8 @@ Always curious, always learning, and always building something new!
 ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-### Generative AI, RAG & Agentic AI
+### 🤖 Generative AI, RAG & Agentic AI
+
 ![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-7B61FF?style=for-the-badge)
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-FF6F00?style=for-the-badge)
@@ -37,7 +52,8 @@ Always curious, always learning, and always building something new!
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Embeddings](https://img.shields.io/badge/Embeddings-00897B?style=for-the-badge)
 
-### Cloud, DevOps & Messaging
+### ☁️ Cloud, DevOps & Messaging
+
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
 ![Amazon ECS](https://img.shields.io/badge/Amazon_ECS-FF9900?style=for-the-badge&logo=amazonecs&logoColor=white)
@@ -49,14 +65,16 @@ Always curious, always learning, and always building something new!
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
 
-### Databases & Data
+### 🗄️ Databases & Data Engineering
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 
-### Frontend
+### 🎨 Frontend
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -64,7 +82,8 @@ Always curious, always learning, and always building something new!
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005C0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
 
-### Testing & Developer Tools
+### 🧪 Testing & Developer Tools
+
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
@@ -76,33 +95,91 @@ Always curious, always learning, and always building something new!
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 
-
-
 ---
 
-## About Me :
+## 👩‍💻 About Me
 
 | | |
 |---|---|
-| 🔭 **I'm currently working on** | AI-powered full-stack applications — an MCQ Generator, a Valentine's Quiz game, and a Game of Thrones RAG Chatbot |
-| 👥 **I'm looking to collaborate on** | Backend-heavy or AI-integrated projects using Java/Spring Boot or Python microservices |
-| 🤝 **I'm looking for help with** | Cracking product-based company interviews & open-source contributions |
-| 🌱 **I'm currently learning** | LLMs, RAG pipelines, and system design patterns for high-scale distributed systems |
-| 💬 **Ask me about** | Spring Boot microservices, AWS cloud solutions, Docker/CI-CD pipelines, or Game of Thrones lore 🐉 |
-| ⚡ **Fun fact** | I built a Game of Thrones chatbot just so I could keep up with the show's storylines — because watching it wasn't enough! |
+| 💼 **Currently working at** | JPMorgan Chase |
+| 🏢 **Previously worked at** | Capgemini |
+| 🔭 **Building** | GenQuest and other practical full-stack and AI-powered applications |
+| 🤝 **Interested in collaborating on** | Java, Spring Boot, Microservices, GenAI and open-source projects |
+| 🌱 **Currently exploring** | Agentic AI, RAG pipelines, LLM applications and system design |
+| 💬 **Ask me about** | Java, Spring Boot, REST APIs, Microservices, AWS, RAG and GenAI |
+| 🧩 **Beyond coding** | Rubik's Cube enthusiast, artist and writer |
+| ⚡ **Fun fact** | I moved from a commerce background into software engineering. Curiosity took me further than I expected! |
+
+---
 
 ## 🚀 Featured Projects
 
-### 🤖 AI MCQ Generator
-An AI-powered application that generates multiple-choice questions on **any topic** instantly. Built with a full-stack architecture — backend APIs + a clean frontend UI. Great for educators, students, and self-learners.
+### 🧠 [GenQuest](https://genquest.in)
+**AI-powered career preparation platform**
 
-### 💌 Valentine's Quiz
-A fun, interactive quiz game built for Valentine's Day. Answer a series of questions, and at the very end — the ultimate question drops: *"Would you like to be my Valentine?"* with a Yes/No twist. *(Spoiler: No isn't really an option 😄)*
+A platform designed to bring multiple parts of job preparation together in one place.
+
+- AI-powered resume analysis and ATS scoring.
+- Job description matching and resume optimization.
+- Cover letter generation.
+- AI voice-based mock interviews.
+- AI career coach and interview preparation.
+
+**Focus:** Generative AI, Full-Stack Development, Backend Engineering, LLM Integration.
+
+### 🎅 [Secret Santa](https://developerpreetiverma.github.io/secret-santa/)
+**A fun Secret Santa experience for teams**
+
+A browser-based Secret Santa application built to make office celebrations easier and more interactive.
+
+- Random and fair name assignments.
+- Animated gift-box reveal and spinning name wheel.
+- Private links for remote participants.
+- Gift suggestions with custom budget selection.
+- No sign-up or backend required.
+
+**Focus:** React, Vite, Tailwind CSS, Framer Motion, GitHub Pages.
+
+### 🧪 [Automation Testground](https://github.com/developerpreetiverma/automation-testground)
+**A playground for automation testing**
+
+A practice environment for exploring and learning browser automation frameworks.
+
+- Dedicated practice scenarios for automation testing.
+- Stable test identifiers.
+- Useful for Selenium, Playwright, Cypress and other automation tools.
+
+**Focus:** React, Automation Testing, Playwright, Cypress.
 
 ### 🐉 Game of Thrones RAG Chatbot
-An AI-powered chatbot inspired by Game of Thrones. Confused about a scene? Can't remember which character died in which season? Raven knows. Built using RAG (Retrieval-Augmented Generation) architecture to answer deep lore questions, character arcs, and plot breakdowns — season by season.
+**A conversational AI experience powered by RAG**
+
+An AI-powered chatbot inspired by the Game of Thrones universe. Ask questions about characters, storylines and events using a retrieval-based architecture.
+
+**Focus:** Python, RAG, Embeddings, Vector Databases, LLMs.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=developerpreetiverma&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 📊 GitHub Statistics
+
+![](https://github-readme-stats.vercel.app/api?username=developerpreetiverma&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)
+
+![](https://nirzak-streak-stats.vercel.app/?user=developerpreetiverma&theme=transparent&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=developerpreetiverma&theme=transparent&hide_border=true&layout=compact)
+
+---
+
+## 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=developerpreetiverma&theme=flat&no-frame=true&no-bg=true&margin-w=4)
+
+---
+
+## 👀 Profile Visitors
+
+![](https://visitcount.itsvg.in/api?id=developerpreetiverma&icon=0&color=0)
+
+---
+
+*Always building. Always learning. Always curious.* 
