@@ -1,4 +1,10 @@
-I'm a **Software Developer with 4+ years of experience** at Capgemini Technology Services Pvt Ltd, specializing in building robust, production-grade backend systems. I'm passionate about clean architecture, cloud-native applications, and leveraging AI to solve real-world problems. Currently on the lookout for opportunities at **product-based companies** where I can ship impactful features at scale.
+I'm a **Software Engineer at JPMorgan Chase** with around **5 years of experience** in software development, previously working at **Capgemini**.
+
+I specialize in **Java, Spring Boot, Microservices, and Backend Engineering**, with a growing focus on **Generative AI, RAG, and Agentic AI**. I enjoy building scalable backend systems, exploring new technologies, and turning ideas into practical products.
+
+I'm also the creator of **[GenQuest](https://genquest.in)**, an AI-powered career preparation platform, where I explore product development and building AI-powered solutions.
+
+Always curious, always learning, and always building something new!
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/developerpreety) 
