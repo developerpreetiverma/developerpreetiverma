@@ -165,13 +165,5 @@ An interactive photo-focused project built to explore creative frontend experien
 
 **Tech:** Frontend Development, JavaScript, Web Technologies.
 
-### Game of Thrones RAG Chatbot
-**A conversational AI experience powered by RAG**
-
-An AI-powered chatbot inspired by the Game of Thrones universe. Ask questions about characters, storylines and events using a retrieval-based architecture.
-
-**Tech:** Python, RAG, Embeddings, Vector Databases, LLMs.
-
----
 
 *Always building. Always learning. Always curious.*
